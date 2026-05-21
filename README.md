@@ -53,11 +53,3 @@ something just to see if it works.
 - 💰 SUTD Baby Shark Fund — S$6,000 for autonomous fumigation robot (Feb 2025)
 - 💰 SUTD Baby Shark Fund — S$2,000 for PlateFull meal planning venture (Feb 2026)
 
----
-
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chaaiirr&show_icons=true&theme=default&hide_border=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chaaiirr&layout=compact&theme=default&hide_border=true" height="150"/>
-</p>
