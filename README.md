@@ -38,7 +38,7 @@ something just to see if it works.
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[PTC Yard Optimiser](https://github.com/chaaiirr/dxb-crisis-milp)** | MILP-based container slot optimiser for a logistics yard, served as a Power BI overlay. 250k+ rows of real yard data. | Julia · JuMP · HiGHS · Power BI |
+| **[PTC Yard Optimiser](https://github.com/chaaiirr/YardOptimiser)** | MILP-based container slot optimiser for a logistics yard, served as a Power BI overlay. 250k+ rows of real yard data. | Julia · JuMP · HiGHS · Power BI |
 | **[DXB Crisis MILP](https://github.com/chaaiirr/dxb-crisis-milp)** | Optimises flight re-routing across 3 UAE airports during a simulated 7-day airspace crisis | Julia · HiGHS |
 | **[Stock Council Analyser](https://github.com/chaaiirr/stock-analyser)** | 13 AI analysts debate a stock and produce a verdict via SSE streaming. Mostly vibecoded, genuinely works. | Python · FastAPI · Claude · Polygon |
 | **[Quant Analyser](https://github.com/chaaiirr/quant-analyser)** | Bloomberg-ish swing trading dashboard — RSI, Sharpe, Beta, drawdown, then a Claude verdict. Built for fun. | Python · FastAPI · TradingView |
